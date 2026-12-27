@@ -2,9 +2,8 @@
 
 Personal wishlist with a portfolio-style carousel and a grid of 3:2 photos. The wishes
 include rose petal jam, hydrogel eye patches, a crane kimono in size M and an
-embroidered velvet pouch. They also include AirPods 5 with the Wireless Charging
-Case (the longer battery life version) and a white city bicycle with a basket
-for a rider who is 172 cm tall, plus a horseback ride for two. The page uses plain
+embroidered velvet pouch, a white city bicycle with a basket for a rider who is
+172 cm tall, and a horseback ride for two. The page uses plain
 HTML, CSS and JavaScript with locally hosted Manrope fonts matching the supplied
 KS Design reference. The `ks design.art` wordmark uses canonical SVG outlines
 and no longer loads a separate script font.
